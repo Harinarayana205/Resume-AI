@@ -1,0 +1,14 @@
+{
+  "candidates": [],
+  "recruiters": [],
+  "recruiterJobs": [],
+  "passwordResetTokens": [],
+  "questions": [],
+  "activeSessions": {},
+  "config": {
+    "verificationThreshold": 70,
+    "testDurationMinutes": 30,
+    "maxTabWarnings": 2,
+    "incompletePenaltyEnabled": true
+  }
+}

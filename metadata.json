@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Resume AI – Verify Skills. Build Trust. Hire Better.",
+  "description": "Production-ready resume skill verification and recruiter matching platform with real code execution, 3-level section scoring, and proctored tests.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
